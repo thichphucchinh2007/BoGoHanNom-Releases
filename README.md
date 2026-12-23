@@ -31,3 +31,4 @@ Kho từ điển và dữ liệu chiết tự được tổng hợp từ các ng
 ## Tác giả
 
 Phát triển bởi **An Tịnh**. Mọi góp ý hoặc báo thiếu chữ có thể xem tại mục **Thông tin** ngay trong ứng dụng.
+<img width="4320" height="8855" alt="BoGoHanNom_UI_Showcase_HD" src="https://github.com/user-attachments/assets/5374c4f4-3059-470e-a0f9-d455027c2735" />
